@@ -1,0 +1,29 @@
+Deployment – Commander AI Advanced v2.0
+
+Platform: Windows 10/11 Server
+Backend: Python Flask
+Database: MySQL 8.0+
+AI Engine: Google Gemini API
+Frontend: HTML, CSS, JavaScript
+Mobile Support: Android APK (Capacitor)
+
+Deployment Requirements
+
+- Python 3.10+
+- MySQL Server 8.0+
+- Valid Gemini API key
+- Configured ".env" file
+- Required dependencies from "requirements.txt"
+- HTTPS-enabled server for online Android access
+
+Deployment Steps
+
+1. Configure MySQL database and user.
+2. Set environment variables in ".env".
+3. Install Python dependencies.
+4. Create the admin account.
+5. Start the Flask application.
+6. Test login, AI chat, voice commands, and monitoring.
+7. Deploy behind a production WSGI server with HTTPS.
+
+Status: Ready for deployment configuration.
