@@ -1,0 +1,14 @@
+# 1. Create virtual environment
+py -m venv .venv
+
+# 2. Activate VENV
+.venv\Scripts\activate
+
+# 3. Upgrade pip
+py -m pip install --upgrade pip
+
+# 4. Install dependencies
+py -m pip install -r requirements.txt
+
+# 5. Run application
+py app.py
